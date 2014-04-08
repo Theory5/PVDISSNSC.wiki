@@ -4,6 +4,7 @@
 
 1.1 setup hostname PVDISSNS
 
-1.2 setup "ubuntu" account password c3, lower.
+1.2 setup "ubuntu" account password ce, lower.
 
-2. 
+2. Install git and additional packages: libcurl4-gnutls-dev libexpat1-dev gettext \
+  libz-dev libssl-dev
