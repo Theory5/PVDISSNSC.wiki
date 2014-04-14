@@ -6,5 +6,6 @@
 
 1.2 setup "ubuntu" account password ce, lower.
 
-2. Install git and additional packages: libcurl4-gnutls-dev libexpat1-dev gettext \
-  libz-dev libssl-dev
+2. Install git and additional packages: git libcurl4-gnutls-dev libexpat1-dev gettext libz-dev libssl-dev
+
+3. 
