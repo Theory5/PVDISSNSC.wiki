@@ -20,7 +20,7 @@
 
 6. restart server 
 
-7.sudo domainjoin-cli join <domain name> <domain admin user>
+7. sudo domainjoin-cli join <domain name> <domain admin user>
 
 8. restart server
 
