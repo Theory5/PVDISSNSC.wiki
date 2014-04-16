@@ -38,7 +38,7 @@ Install/Configure Samba:
 2. rename smb.conf: sudo mv smb.conf smb.bak
 
 3. create new smb.conf, enter information below:
-
+---------------------------
 # Custom samba config file for domain integration for drivers
 
 [global]
@@ -70,6 +70,11 @@ create mote = 0777
 directory mode = 0777
 writeable = yes
 guest ok = no
+-----------------------
+
+4. Run this to patch things up between PBIS and Samba: sudo /opt/pbis/bin/samba-interop-install --install
+
+5. sudo service smbd restart
 
 
 
