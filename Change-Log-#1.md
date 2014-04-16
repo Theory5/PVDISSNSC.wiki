@@ -10,9 +10,9 @@
 
 3. wget http://download.beyondtrust.com/PBISO/8.0.0.2016/linux.deb.x64/pbis-open-8.0.0.2016.linux.x86_64.deb.sh
 
-4. chmod +x pbis-open-8.0.0.2016.linux.x86_64.deb.sh
+4. Alter permissions: chmod +x pbis-open-8.0.0.2016.linux.x86_64.deb.sh
 
-5. sudo ./pbis-open-8.0.0.2016.linux.x86_64.deb.sh
+5. Run package via sh: sudo ./pbis-open-8.0.0.2016.linux.x86_64.deb.sh
 
 5.1 Answering questions: 
           a)yes
@@ -20,7 +20,10 @@
 
 6. restart server 
 
-7. sudo domainjoin-cli join <domain name> <domain admin user>
+7. Join Domain: sudo domainjoin-cli join <domain name> <domain admin user>
 
 8. restart server
 
+9. Set Domain as default: sudo /opt/pbis/bin/config AssumeDefaultDomain true
+
+10. Delete Cache sudo /opt/pbis/bin/ad-cache --delete-all
