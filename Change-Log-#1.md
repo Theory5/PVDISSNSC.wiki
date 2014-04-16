@@ -37,40 +37,9 @@ Install/Configure Samba:
 
 2. rename smb.conf: sudo mv smb.conf smb.bak
 
-3. create new smb.conf, enter information below:
----------------------------
-!# Custom samba config file for domain integration for drivers
+3. create new smb.conf, see smb.conf in repo.
 
-[global]
-workgroup = JWU
-realm = JWU.EDU
-preferred master = no
-server string = ISS Storage Server
-security = ADS
-encrypt passwords = yes
-log level = 3
-log file = /var/log/samba/%m
-max log size = 50
-printcap name = cups
-printing = cups
-idmap uid = 50-9999999999
-idmap gid = 50-9999999999
-;template primary group = "Domain Users"
-template shell = /bin/bash
 
-!#requred for pbis:
-machine password timeout = 0
-
-[Drivers]
-comment = drivers share for ISS
-path = /drivers
-valid users = JWU.EDU\domain^users
-read only = no
-create mote = 0777
-directory mode = 0777
-writeable = yes
-guest ok = no
------------------------
 
 4. Run this to patch things up between PBIS and Samba: sudo /opt/pbis/bin/samba-interop-install --install
 
