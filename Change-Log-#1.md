@@ -1,4 +1,4 @@
-Notes: Winbind conflicts with PBIS
+Notes: Winbind conflicts with PBIS. Remove winbind by typing in apt-get remove winbind
 
 1. 1st change log - initial configuration and settings (some numbers are messed up, see edit for proper numbering and formatting)
 
