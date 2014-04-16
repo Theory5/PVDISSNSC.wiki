@@ -17,7 +17,6 @@
 5.1 Answering questions: 
           a)yes
           b)yes
-
 6. restart server 
 
 7.
