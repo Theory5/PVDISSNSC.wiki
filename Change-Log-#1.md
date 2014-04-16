@@ -12,4 +12,12 @@
 
 4. chmod +x pbis-open-8.0.0.2016.linux.x86_64.deb.sh
 
-5. 
+5. sudo ./pbis-open-8.0.0.2016.linux.x86_64.deb.sh
+
+5.1 Answering questions: 
+          a)yes
+          b)yes
+
+6. restart server 
+
+7.
