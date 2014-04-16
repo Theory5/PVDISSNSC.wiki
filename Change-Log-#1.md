@@ -39,7 +39,7 @@ Install/Configure Samba:
 
 3. create new smb.conf, enter information below:
 ---------------------------
-# Custom samba config file for domain integration for drivers
+!# Custom samba config file for domain integration for drivers
 
 [global]
 workgroup = JWU
@@ -58,7 +58,7 @@ idmap gid = 50-9999999999
 ;template primary group = "Domain Users"
 template shell = /bin/bash
 
-#requred for pbis:
+!#requred for pbis:
 machine password timeout = 0
 
 [Drivers]
