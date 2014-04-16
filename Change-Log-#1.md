@@ -1,4 +1,4 @@
-1st change log - initial configuration and settings
+1st change log - initial configuration and settings (some numbers are messed up, see edit for proper numbering and formatting)
 
 1. Install Ubuntu 13.10 64-bit Edition
 
@@ -20,4 +20,7 @@
 
 6. restart server 
 
-7.
+7.sudo domainjoin-cli join <domain name> <domain admin user>
+
+8. restart server
+
