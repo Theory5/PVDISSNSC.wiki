@@ -1,4 +1,4 @@
-1st change log - initial configuration and settings (some numbers are messed up, see edit for proper numbering and formatting)
+1. 1st change log - initial configuration and settings (some numbers are messed up, see edit for proper numbering and formatting)
 
 1. Install Ubuntu 13.10 64-bit Edition
 
