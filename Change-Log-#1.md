@@ -8,4 +8,8 @@
 
 2. Install git and additional packages: git libcurl4-gnutls-dev libexpat1-dev gettext libz-dev libssl-dev
 
-3. 
+3. wget http://download.beyondtrust.com/PBISO/8.0.0.2016/linux.deb.x64/pbis-open-8.0.0.2016.linux.x86_64.deb.sh
+
+4. chmod +x pbis-open-8.0.0.2016.linux.x86_64.deb.sh
+
+5. 
