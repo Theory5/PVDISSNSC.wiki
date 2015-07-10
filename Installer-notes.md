@@ -4,3 +4,9 @@ http://download.beyondtrust.com/PBISO/8.3/pbis-open-8.3.0.3287.linux.x86_64.deb.
 
 For PBIS 8.3
 
+Bugs and Issues:
+
+**no talloc stackframe at ../source3/param/loadparm.c:4864, leaking memory**
+
+http://askubuntu.com/questions/477002/loadparm-c4864-leaking-memory
+
