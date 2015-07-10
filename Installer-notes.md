@@ -10,3 +10,5 @@ Bugs and Issues:
 
 http://askubuntu.com/questions/477002/loadparm-c4864-leaking-memory
 
+**Not working? READ THE CHANGE LOG #1**
+
