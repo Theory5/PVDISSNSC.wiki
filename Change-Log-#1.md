@@ -33,6 +33,8 @@ Notes: Winbind conflicts with PBIS. Remove winbind by typing in apt-get remove w
 
 Install/Configure Samba:
 
+If getting ERROR_PRoduct_version, follow these steps:http://www.troliver.com/?p=226
+
 1. sudo apt-get install samba smbfs smbclient (smbfs is replaced by cifs-utils)
 
 2. rename smb.conf: sudo mv smb.conf smb.bak
