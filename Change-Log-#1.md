@@ -30,6 +30,18 @@ Notes: Winbind conflicts with PBIS. Remove winbind by typing in apt-get remove w
 
 10. Delete Cache sudo /opt/pbis/bin/ad-cache --delete-all
 
+11. 
+
+From a terminal:
+sudo vi /etc/pam.d/common-session
+
+Find the line that states the following:
+session sufficient pam_lsass.so
+
+Replace it with:
+session [success=ok default=ignore] pam_lsass.so
+
+
 
 Install/Configure Samba:
 
