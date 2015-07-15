@@ -60,4 +60,6 @@ If getting ERROR_PRoduct_version, follow these steps:http://www.troliver.com/?p=
 5. sudo service smbd restart
 
 
+6. Finally, ensure the Samba smb.conf file specifies the Kerberos Keytab, or it won't work.
 
+http://askubuntu.com/questions/333127/samba-share-not-accessible-from-windows-7-on-domain-via-hostname
